@@ -6,7 +6,7 @@ I build backend services, developer tools, and full-stack applications. My recen
 
 I'm looking to contribute to **Go** repositories, especially CLI tools, HTTP libraries, and backend infrastructure. I'm interested in reproducible bug reports, focused fixes, regression tests, and improvements to documentation and examples. I'm also open to collaboration on AI and full-stack projects.
 
-## Selected Go projects
+## Recent Projects
 
 | Project | What it does |
 | --- | --- |
