@@ -26,7 +26,7 @@ I'm looking to contribute to **Go** repositories, especially CLI tools, HTTP lib
 Public pull requests, issues, and reviews in repositories outside my personal account.
 
 <!-- recent-activity:start -->
-- 17 Nov 2026 · **Merged PR** · [Zenoguy/VMARO#6](https://github.com/Zenoguy/VMARO/pull/6) — Update Groq model to openai/gpt-oss-120b
+Recent public contributions will appear here.
 <!-- recent-activity:end -->
 
 ## Connect
